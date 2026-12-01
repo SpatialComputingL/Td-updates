@@ -35,7 +35,8 @@ Virtual objects connect the tracked body to the content. A tracked hand has no m
 | Position XYZ, Rotate XYZ | placement in the room frame |
 | Get pos (shift + M) | captures a position instead of typing it |
 | Outer shell + Radius | sphere only. Adds an outer sphere for a soft edge, used by Fade to sphere. |
-| Viewport | camera for the node preview only. It does not move the object. |
+| Viewport | camera for the node preview only, also as tabs in the viewer (choosing one resets that camera) |
+| Hide in viewer | leaves the object out of the [[Virtual object viewer]], also as the *Hide* tab |
 
 ## Outputs
 

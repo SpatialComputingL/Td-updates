@@ -4,6 +4,7 @@
 
 ## What changed
 
+- **`virtual_object`**: view tabs in its viewer and a **Hide** tab.
 - **`virtual_object_viewer`**: view tabs, and a **Projection** preview that draws your wall and floor images on the room, to scale. New style **None** shows only the images.
 - New **`nav360`**: look around in a 360 video by turning your body, on one screen or on walls and floor. Wire the heading into its input, e.g. from `CALC_normal_and_angle`.
 - **`CALC_normal_and_angle`**: simulates a body when no points are wired in, and no longer shows an error then.

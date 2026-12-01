@@ -18,7 +18,8 @@ In: position (CHOP, optional) · Out: shape (POP) and position + size (CHOP)
 - Position XYZ, Rotate XYZ: place in the room (X = width, Y = height, Z = depth)
 - Get pos (shift+m): grab a position instead of typing it
 - Outer shell + Radius: sphere only, a larger outer sphere for a soft edge, used by Fade to sphere
-- Viewport: preview camera only, doesn't move the object
+- Viewport: preview camera only. The tabs in the viewer (Perspective, Top, Front, Right) do the same and put the camera back in place. In Top, Front and Right you can drag the object.
+- Hide in viewer: leaves this object out of `virtual_object_viewer`. The **Hide** tab does the same; it is white while hidden.
 
 ## Outputs
 
