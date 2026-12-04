@@ -23,7 +23,7 @@ nav360 is a video *input*: it brings an existing image world into the room, wher
 
 - **Source order.** A wired TOP wins over the *Movie File*; *Force Test Pattern* wins over both. With neither, a test pattern shows the room's directions (front, right, back, left), eye height, the corners at every 90 degrees, and a marker that circles once in 20 s to reveal stutter.
 - **Heading.** *Yaw Source* is body, manual (drag on the viewer) or auto (manual while tracking is lost). *Calibrate* sets the current body direction as forward. *Gain* and *Invert Direction* shape how turning maps to the view.
-- **Pitch** (research state): follows the body when *Enable Pitch* is on and *Pitch Source* is Body, using the up/down output of `CALC_direction_3d`.
+- **Pitch** (work in progress): follows the body when *Enable Pitch* is on and *Pitch Source* is Body, using the up/down output of `CALC_direction_3d`.
 - **Feel.** Smoothing, responsiveness, a deadzone and a maximum view speed keep the image calm. When tracking is lost the view holds, eases or returns after a timeout, and blends back on reacquire.
 - **Room.** Room size (5 × 5 × 3.3 m by default), eye position and *Room Gain* define how the 360 image wraps the walls and floor. Wall and floor resolutions follow the resolution CHOPs of the projection components when they sit beside nav360; otherwise the lab resolution is used.
 

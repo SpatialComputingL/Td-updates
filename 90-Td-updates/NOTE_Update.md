@@ -6,6 +6,7 @@
 
 - **`nav360`**: look around in a 360 video by turning your body, on one screen or on the walls and floor. Wire a heading into its input, e.g. from `CALC_normal_and_angle`. A second input takes your own 2:1 image. Tabs Film, Body, Feel and Room; a test signal shows direction, eye height, floor front and stutter.
 - **`CALC_normal_and_angle`**: the direction a body faces (0 to 360 degrees) from two points, e.g. the shoulders. With nothing wired in it simulates a body, so you can work at home.
+- **`CALC_direction_3d`** (work in progress): heading and tilt from three points (shoulders and head), so `nav360` can also look up and down with the body (Enable Pitch). Simulates a body without points.
 - **`audio_analysis_ctrl`**: plays or listens to up to 18 tracks (files, microphones, CHOPs) and gives low, mid, high and total per track, 0 to 1, to drive visuals. A loudness curve you drag on its panel. For a presentation: one **Global** copy leads student copies (**Followers**), which take its sound and inputs, and the settings it shares (Global page).
 - **`path_recorder`** (work in progress): records where an object goes, point by point or continuously, and plays it back as a smooth timed path that another object follows. Saves and loads paths as `.tsv`.
 - **`CALC_xyz_to_uv`** (work in progress): where a point in the room lands in the 360 panorama and on the floor image, to place a spot or mask exactly where an object is.
@@ -37,7 +38,7 @@
 
 ## Planned
 
-- `CALC_normal_and_angle`, second phase: choose the plane (XY, XZ or YZ) or combine them, and steer `nav360` up and down as well. Today `nav360` only tilts by hand.
+- `CALC_normal_and_angle`, second phase: choose the plane (XY, XZ or YZ) or combine them. Up and down with the body now comes from `CALC_direction_3d`.
 
 ## Documentation
 

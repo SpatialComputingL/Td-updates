@@ -73,12 +73,12 @@ The direction in the XZ plane at right angles to the line between the two points
 - **Forward and backward swapped:** swap the inputs, or add 180.
 - **Test values although one point is wired:** both inputs need a point.
 
-### CALC_direction_3d (research, work in progress)
+### CALC_direction_3d (released, work in progress)
 
 **In:** three points (left, right, above)
 **Out:** left/right and up/down in degrees
 
-The three-point version adds tilt, which lets the view in [[360 navigation]] look up and down with the body (*Enable Pitch*). *Flip Facing* turns the direction round (third point below the pair, or left and right swapped), *Rotate starting point* and *Tilt starting point* add to left/right and up/down, and *Status* names what is missing. With nothing wired, a test body follows the mouse, two sliders or a slow spin. Outputs: `degrees`, `pitch`, the facing vector `nx ny nz`, the centre `cx cy cz`, and `valid`, `tracked`, `simulated`. In `collection_base.toe` beside CALC_normal_and_angle (README `info_CALC_direction_3d`); not in the lab release.
+The three-point version adds tilt, which lets the view in [[360 navigation]] look up and down with the body (*Enable Pitch*). *Flip Facing* turns the direction round (third point below the pair, or left and right swapped), *Rotate starting point* and *Tilt starting point* add to left/right and up/down, and *Status* names what is missing. With nothing wired, a test body follows the mouse, two sliders or a slow spin. Outputs: `degrees`, `pitch`, the facing vector `nx ny nz`, the centre `cx cy cz`, and `valid`, `tracked`, `simulated`. In `collection_base.toe` beside CALC_normal_and_angle (README `info_CALC_direction_3d`). In the lab release since December 2026; not yet tested in the lab.
 
 ## Room to image: CALC_xyz_to_uv (work in progress)
 
@@ -108,6 +108,6 @@ Since the October 2026 revision, CALC replaces four earlier components: `DIST_be
 
 ## References
 
-- User README: [[CALC-README]]; body direction: [[CALC_normal_and_angle-README]], [[CALC_direction_3d-README]] (research); room to image: [[CALC_xyz_to_uv-README]]
+- User README: [[CALC-README]]; body direction: [[CALC_normal_and_angle-README]], [[CALC_direction_3d-README]]; room to image: [[CALC_xyz_to_uv-README]]
 - Repository: <https://github.com/SpatialComputingL/Td-updates>
 - Overview: [[Lab Tools]]

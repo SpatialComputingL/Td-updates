@@ -8,7 +8,7 @@ license: Apache-2.0
 updated: 2026-12-04
 ---
 ## Info 
-The Spatial Computing Lab (LUCAscl\*) gives artists, students and researchers a shared set of custom [TouchDesigner](https://derivative.ca/) components ("toxes"). These components hide the lab's specific hardware behind a small number of stable interfaces. There are thirteen components and one upgrade helper, grouped into these layers:
+The Spatial Computing Lab (LUCAscl\*) gives artists, students and researchers a shared set of custom [TouchDesigner](https://derivative.ca/) components ("toxes"). These components hide the lab's specific hardware behind a small number of stable interfaces. There are fourteen components and one upgrade helper, grouped into these layers:
 
 - **Sensing:** body tracking and camera images from [Azure Kinect](https://learn.microsoft.com/en-us/previous-versions/azure/kinect-dk/) sensors.
 - **Spatial logic:** virtual objects and their viewer, recorded paths, and calculations between bodies, objects and images.
@@ -105,7 +105,7 @@ The components are distributed as one folder: an example `.toe` project file (`c
   - give a POP to anything that expected a SOP
 
 **Revision, 4 December 2026.**
-- New: `nav360` (360 film navigated by the body, onto walls and floor), `path_recorder` (record and replay paths), `CALC_xyz_to_uv` (room position to panorama and floor image), `CALC_normal_and_angle` (body heading, with a simulated body at home), `audio_analysis_ctrl` (sound to control values) and `upgrade_virtual_objects`.
+- New: `nav360` (360 film navigated by the body, onto walls and floor), `path_recorder` (record and replay paths), `CALC_xyz_to_uv` (room position to panorama and floor image), `CALC_normal_and_angle` (body heading, with a simulated body at home), `CALC_direction_3d` (heading and tilt from three points, work in progress), `audio_analysis_ctrl` (sound to control values) and `upgrade_virtual_objects`.
 - `virtual_object` and `virtual_object_viewer` are containers with view tabs; the viewer previews the wall and floor projections on the room, to scale.
 - `Ambisonics_sound_ctrl`: markers, channel and gain per source, falloff curves, *Link audio analysis* and a stereo monitor. *Rangegain* is now *Range*; source 1 is block 1.
 - `CALC` takes CHOPs as well as POPs (*Chop/Pop*).
