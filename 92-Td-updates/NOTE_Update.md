@@ -1,4 +1,4 @@
-# Update 90: 360 navigation, audio analysis, paths, projection preview
+# Update 92: 360 navigation, audio analysis, paths, projection preview
 
 **Status:** prepared December 4, 2026. Compared with update 75 (October 2, 2026). The projection changes were tested on the lab projectors; the rest is not yet tested in the lab.
 
@@ -9,7 +9,7 @@
 - **`CALC_direction_3d`** (work in progress): heading and tilt from three points (shoulders and head), so `nav360` can also look up and down with the body (Enable Pitch). Simulates a body without points.
 - **`audio_analysis_ctrl`**: plays or listens to up to 18 tracks (files, microphones, CHOPs) and gives low, mid, high and total per track, 0 to 1, to drive visuals. A loudness curve you drag on its panel. For a presentation: one **Global** copy leads student copies (**Followers**), which take its sound and inputs, and the settings it shares (Global page).
 - **`path_recorder`** (work in progress): records where an object goes, point by point or continuously, and plays it back as a smooth timed path that another object follows. Saves and loads paths as `.tsv`.
-- **`CALC_xyz_to_uv`** (work in progress): where a point in the room lands in the 360 panorama and on the floor image, to place a spot or mask exactly where an object is.
+- **`CALC_xyz_to_uv`** (work in progress): where a point in the room lands in the 360 panorama and on the floor image, to place a spot or mask exactly where an object is. In `collection_base.toe` it is wired after `path_recorder`: `circle1` follows the object on the floor image, `circle2` in the panorama. **Centre UV** is on, so the values go straight into Circle and Transform TOPs.
 - **`upgrade_virtual_objects`**: swaps the old virtual objects in a patch for the new ones and keeps names, settings and wires.
 
 ## What changed

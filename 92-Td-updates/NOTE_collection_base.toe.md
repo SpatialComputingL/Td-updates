@@ -18,5 +18,6 @@ Toxes are built dynamically in the way that your settings in the components are 
 - **360 navigator:** `CALC_normal_and_angle` fakes a turning body, `nav360` looks around with it and feeds the wall and floor projections.
 - **Virtual object viewer:** the room with those projections on it. Try the view tabs, **Projection** and Style **None**. Hidden objects come back with their **Hide** tab.
 - **Audio analysis and spatial sound:** switch **Link audio analysis** and **Active** on in `Ambisonics_sound_ctrl` to hear the analysed music from the moving object. `virtual_object1` grows with the low notes.
+- **Spatial paths:** `path_recorder` records a route and plays it back; `CALC_xyz_to_uv` shows where the moving object lands, with `circle1` on the floor image and `circle2` in the 360 panorama.
 - Sensors, calculations and the multi screen projection work as before. Sensors and cameras need the lab.
 - **Notes toggle:** click `notes_toggle` near the start to hide or show every annotation, comment, network box and README note.
