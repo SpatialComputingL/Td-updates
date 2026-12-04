@@ -34,7 +34,7 @@
 - **Virtual objects:** `virtual_object` and `virtual_object_viewer` are now containers, so replacing the file is not enough in an older patch. Use `upgrade_virtual_objects`: save a copy of your project, drag it into the network with your virtual objects, press **Check**, then **Upgrade**. Drag the new viewer in by hand.
 - **Ambisonics:** check your sound sources after updating. Source 1 is now block 1 (block 0 is a locked example), so settings saved in an older patch may shift. Re-enter Audio CHOP and Range if needed. The spheres in the old 3D view are replaced by the markers.
 - Keep virtual objects and the viewer in the same network.
-- **Audio analysis example:** the eight-channel recording is not included. Put `cello_counterpoint_8ch.flac` in an `Audio` folder next to `audio_analysis_8ch.toe`, or choose your own file.
+- **Audio analysis example:** keep the `Audio` folder (with the eight-channel cello recording) next to `audio_analysis_8ch.toe`. The recording is for students of the lab only; do not pass it on.
 
 ## Planned
 

@@ -145,7 +145,7 @@ Copies are made by dropping the `.tox` again, or by dragging it in several times
 
 ## Starting point
 
-The distributed `.tox` opens with two inputs: `music`, TouchDesigner's bundled sample track, and `input2`, the built-in microphone. The example project `Audio analysis 8channels` (`audio_analysis_8ch.toe`) holds a Global on an eight-channel cello recording, with `Ambisonics_sound_ctrl` beside it to listen; the recording itself is not distributed.
+The distributed `.tox` opens with two inputs: `music`, TouchDesigner's bundled sample track, and `input2`, the built-in microphone. The example project `Audio analysis 8channels` (`audio_analysis_8ch.toe`) holds a Global on an eight-channel cello recording, with `Ambisonics_sound_ctrl` beside it to listen; the recording is included for students of the lab only.
 
 ## Test status
 
