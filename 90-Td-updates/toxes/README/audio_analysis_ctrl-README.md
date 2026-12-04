@@ -5,7 +5,7 @@ Use them to drive visuals. The component is its own audio source, so you don't n
 
 In: none (or a CHOP dragged onto an input) · Out: one CHOP per track (low mid high total) + `out_all` + `out_audio`
 
-Last updated: 2026-12-01
+Last updated: 2026-12-04
 
 ## How to use
 

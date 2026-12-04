@@ -1,11 +1,11 @@
-﻿# Ambisonics sound control
+# Ambisonics sound control
 
 Places sound sources in 3D space and sends them to the ambisonics speaker system.
 Each source has its own position, size and audio input.
 
 In: one position per source (CHOP) · Out: audio per source to Dante (and/or a stereo monitor), positions and ranges to Max
 
-Last updated: 2026-12-01
+Last updated: 2026-12-04
 
 ## How to use
 
