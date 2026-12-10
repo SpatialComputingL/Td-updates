@@ -14,7 +14,7 @@ Last updated: 2026-12-01
 1. Wire joint outlets of Sensor - Azure skeleton into the green inputs. Each becomes a sphere.
 2. Virtual objects in the same network appear with their own colour.
 3. Pick a view with the tabs: Perspective, Top, Front, Right.
-4. To see your projections, click **Projection**. `wall_projection`, `floor_projection` or both: one is enough.
+4. To see your projections, click **Projection**. `projection_wall`, `projection_floor` or both: one is enough.
 
 ## Settings
 
@@ -37,7 +37,7 @@ The projection preview is to scale: walls of 5 x 3.3 m and a floor of 5 x 5 m, w
 
 - A wall or the floor stays empty: that projection component is missing, or nothing is wired into that input.
 - Panoramic: only input 1 is used. A narrower image with Fit on Native Resolution covers only the middle, as in the lab.
-- "no projection component found": put `wall_projection` or `floor_projection` beside the viewer, or one network above it.
+- "no projection component found": put `projection_wall` or `projection_floor` beside the viewer, or one network above it.
 - A cook loop warning: do not feed a render of this viewer back into a projection component while the preview is on.
 - Empty picture with Style None: the projection preview is off.
 - Everything in one spot: nothing wired, or the sensor isn't running.

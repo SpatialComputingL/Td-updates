@@ -13,7 +13,7 @@ Last updated: 2026-12-01
 2. Put a Fit TOP before the component:
 
 ```
-moviefilein → fit → floor_projection
+moviefilein → fit → projection_floor
 ```
 
 3. Press Configure.

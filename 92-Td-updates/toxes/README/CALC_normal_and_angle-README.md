@@ -3,9 +3,9 @@
 Turns two points, e.g. the left and right shoulder, into the direction a body faces (degrees).
 Without points it simulates a turning body, to test at home.
 
-In: two points (POPs, or CHOPs with `tx ty tz`) · Out: `degrees`, 0 to 360
+In: two points (POPs, or CHOPs with `tx ty tz`) · Out: `degrees`, 0 to 360, and the centre `cx cy cz`
 
-Last updated: 2026-12-01
+Last updated: 2026-12-10
 
 ## How to use
 
@@ -28,6 +28,7 @@ Last updated: 2026-12-01
 ## Outputs
 
 - `degrees`: direction in the XZ plane, at right angles to the line between the two points
+- `cx cy cz`: the point halfway between the two points (0 while the test body is used), e.g. for `path_recorder`: drag this CALC into Sources for the position and into Orientation for the heading
 
 ## Normal, not bugs
 

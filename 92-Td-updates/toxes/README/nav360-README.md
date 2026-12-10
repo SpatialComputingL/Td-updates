@@ -11,7 +11,7 @@ Last updated: 2026-12-01
 1. Choose your film in **Movie File**, or wire a 2:1 video (a TOP) into the video input, for example your own composite. A wired video wins over the film; **Force Test Pattern** wins over both. Empty shows a test pattern.
 2. Wire `CALC_normal_and_angle` into the input of `nav360`. Without a sensor, set its Test **Mode** to Spin, or set **Yaw Source** to Manual here and drag on the viewer.
 3. With a sensor: wire the two shoulder points into `CALC_normal_and_angle`, then press **Calibrate** while facing forward.
-4. One screen: use output 1. In the lab: wire the walls output into `wall_projection` (Panoramic on) and the floor output into `floor_projection`.
+4. One screen: use output 1. In the lab: wire the walls output into `projection_wall` (Panoramic on) and the floor output into `projection_floor`.
 
 ## Settings
 
@@ -31,8 +31,8 @@ Inside `tracking`: input mode (a heading, or two shoulder positions) and channel
 ## Outputs
 
 - out1: the view for one screen
-- Walls: left, front and right wall as one strip, sized by `wall_projection`
-- Floor: sized by `floor_projection`
+- Walls: left, front and right wall as one strip, sized by `projection_wall`
+- Floor: sized by `projection_floor`
 
 ## Test signal
 
