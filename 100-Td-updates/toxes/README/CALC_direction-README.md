@@ -1,11 +1,11 @@
-# CALC direction 3d (work in progress)
+# CALC direction (work in progress)
 
 Turns two or three points into the direction a body faces: the left and right shoulder give left/right; the head as a third point adds up/down. In degrees.
 Without points it simulates a body, to test at home. Work in progress.
 
 In: two or three points (POPs, or CHOPs with `tx ty tz`) · Out: `degrees`, `pitch`, `rx ry` and more
 
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 ## How to use
 

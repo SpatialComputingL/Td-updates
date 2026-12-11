@@ -80,7 +80,7 @@ Last updated: 2026-12-11
 
 ## Orientation Sources: recording turns
 
-- Drag the source of the turns onto **Orientation Sources**: CALC_direction_3d (heading, and tilt with three points; while it loses the body it keeps the last turn), a virtual_object (its Rotate), an Object COMP (its world rotation) or a CHOP whose channels are `rx ry rz` in threes.
+- Drag the source of the turns onto **Orientation Sources**: CALC_direction (heading, and tilt with three points; while it loses the body it keeps the last turn), a virtual_object (its Rotate), an Object COMP (its world rotation) or a CHOP whose channels are `rx ry rz` in threes.
 - Turns pair with points in order: the first turn with the first point. One turn for several points: every point gets it.
 - On the Play page, **Orientation** Recorded plays them back; Along Path makes the object face where it goes instead.
 - Every point in the table can have its own `interp` (step, linear, spline) and `ease`; empty uses the Play page.

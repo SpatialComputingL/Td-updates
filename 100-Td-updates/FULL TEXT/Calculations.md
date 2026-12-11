@@ -12,7 +12,7 @@ updated: 2026-12-04
 **In:** 2 [POPs](https://docs.derivative.ca/POP) (point or shape), or [CHOPs](https://docs.derivative.ca/CHOP) (points)
 **Out:** 1 CHOP
 
-Also in this note: the body-direction calculations `CALC_normal_and_angle` and `CALC_direction_3d`, and `CALC_xyz_to_uv`, which finds where a point in the room lands in the 360 panorama and on the floor image.
+Also in this note: the body-direction calculations `CALC_normal_and_angle` and `CALC_direction`, and `CALC_xyz_to_uv`, which finds where a point in the room lands in the 360 panorama and on the floor image.
 
 CALC measures how two spatial entities relate to each other: two points, a point and a shape, or two shapes. It reduces that relation to one control signal. Four measurements are available: centre-to-centre distance, signed distance to a surface, an inside/outside test, and a smooth fade between two concentric spheres. Together these are enough for most body-to-object interactions in the lab, such as proximity, entering a zone, and gradual transitions. They come from a single component with one predictable output.
 
@@ -73,12 +73,12 @@ The direction in the XZ plane at right angles to the line between the two points
 - **Forward and backward swapped:** swap the inputs, or add 180.
 - **Test values although one point is wired:** both inputs need a point.
 
-### CALC_direction_3d (released, work in progress)
+### CALC_direction (released, work in progress)
 
 **In:** three points (left, right, above)
 **Out:** left/right and up/down in degrees
 
-The three-point version adds tilt, which lets the view in [[360 navigation]] look up and down with the body (*Enable Pitch*). *Flip Facing* turns the direction round (third point below the pair, or left and right swapped), *Rotate starting point* and *Tilt starting point* add to left/right and up/down, and *Status* names what is missing. With nothing wired, a test body follows the mouse, two sliders or a slow spin. Outputs: `degrees`, `pitch`, the facing vector `nx ny nz`, the centre `cx cy cz`, and `valid`, `tracked`, `simulated`. In `collection_base.toe` beside CALC_normal_and_angle (README `info_CALC_direction_3d`). In the lab release since December 2026; not yet tested in the lab.
+The three-point version adds tilt, which lets the view in [[360 navigation]] look up and down with the body (*Enable Pitch*). *Flip Facing* turns the direction round (third point below the pair, or left and right swapped), *Rotate starting point* and *Tilt starting point* add to left/right and up/down, and *Status* names what is missing. With nothing wired, a test body follows the mouse, two sliders or a slow spin. Outputs: `degrees`, `pitch`, the facing vector `nx ny nz`, the centre `cx cy cz`, and `valid`, `tracked`, `simulated`. In `collection_base.toe` beside CALC_normal_and_angle (README `info_CALC_direction`). In the lab release since December 2026; not yet tested in the lab.
 
 ## Room to image: CALC_xyz_to_uv (work in progress)
 
@@ -108,6 +108,6 @@ Since the October 2026 revision, CALC replaces four earlier components: `DIST_be
 
 ## References
 
-- User README: [[CALC-README]]; body direction: [[CALC_normal_and_angle-README]], [[CALC_direction_3d-README]]; room to image: [[CALC_xyz_to_uv-README]]
+- User README: [[CALC-README]]; body direction: [[CALC_normal_and_angle-README]], [[CALC_direction-README]]; room to image: [[CALC_xyz_to_uv-README]]
 - Repository: <https://github.com/SpatialComputingL/Td-updates>
 - Overview: [[Lab Tools]]

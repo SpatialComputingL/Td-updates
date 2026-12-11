@@ -17,13 +17,13 @@ nav360 lets a visitor look around inside a 360 film by turning their body. The f
 
 ## Role in the setup
 
-nav360 is a video *input*: it brings an existing image world into the room, where [[Wall projection]] and [[Floor projection]] bring generated content out of it. The heading comes from two or three tracked joints (shoulders, head) through `CALC_normal_and_angle` or, in research, `CALC_direction_3d`. The outputs go straight into the projection components, and the [[Simulator]] uses the same outputs to rehearse at a desk.
+nav360 is a video *input*: it brings an existing image world into the room, where [[Wall projection]] and [[Floor projection]] bring generated content out of it. The heading comes from two or three tracked joints (shoulders, head) through `CALC_normal_and_angle` or, in research, `CALC_direction`. The outputs go straight into the projection components, and the [[Simulator]] uses the same outputs to rehearse at a desk.
 
 ## Technical specification
 
 - **Source order.** A wired TOP wins over the *Movie File*; *Force Test Pattern* wins over both. With neither, a test pattern shows the room's directions (front, right, back, left), eye height, the corners at every 90 degrees, and a marker that circles once in 20 s to reveal stutter.
 - **Heading.** *Yaw Source* is body, manual (drag on the viewer) or auto (manual while tracking is lost). *Calibrate* sets the current body direction as forward. *Gain* and *Invert Direction* shape how turning maps to the view.
-- **Pitch** (work in progress): follows the body when *Enable Pitch* is on and *Pitch Source* is Body, using the up/down output of `CALC_direction_3d`.
+- **Pitch** (work in progress): follows the body when *Enable Pitch* is on and *Pitch Source* is Body, using the up/down output of `CALC_direction`.
 - **Feel.** Smoothing, responsiveness, a deadzone and a maximum view speed keep the image calm. When tracking is lost the view holds, eases or returns after a timeout, and blends back on reacquire.
 - **Room.** Room size (5 × 5 × 3.3 m by default), eye position and *Room Gain* define how the 360 image wraps the walls and floor. Wall and floor resolutions follow the resolution CHOPs of the projection components when they sit beside nav360; otherwise the lab resolution is used.
 

@@ -9,8 +9,8 @@ Last updated: 2026-12-10
 ## How to use
 
 1. Choose your film in **Movie File**, or wire a 2:1 video (a TOP) into the video input, for example your own composite. A wired video wins over the film; **Force Test Pattern** wins over both. Empty shows a test pattern.
-2. Wire the body into the input of `nav360`: `CALC_direction_3d`, `path_recorder` or `lab_simulator`. Without a sensor, use lab_simulator, or set **Yaw Source** to Manual here and drag on the viewer.
-3. With a sensor: wire the shoulders and head into `CALC_direction_3d`, then press **Calibrate** while facing forward.
+2. Wire the body into the input of `nav360`: `CALC_direction`, `path_recorder` or `lab_simulator`. Without a sensor, use lab_simulator, or set **Yaw Source** to Manual here and drag on the viewer.
+3. With a sensor: wire the shoulders and head into `CALC_direction`, then press **Calibrate** while facing forward.
 4. A recording or the simulator: wire path_recorder or lab_simulator into the input. The heading comes from `degrees`, else from `ry`; tilt from `pitch` or `rx` (with Enable Pitch on and Pitch Source Body). Set **Eye Position** on the Room tab to Input to let the viewer walk.
 5. One screen: use output 1. In the lab: wire the walls output into `projection_wall` (Panoramic on) and the floor output into `projection_floor`.
 

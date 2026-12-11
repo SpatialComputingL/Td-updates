@@ -10,7 +10,7 @@ Last updated: 2026-12-11
 ## How to use
 
 1. Drop what fills the room on **Walls** and **Floor**: a nav360, projection_wall / projection_floor, or any TOP. The nav360 behind them (dropped there, or feeding the projection COMP or TOP) sets the room size, eye height and field of view.
-2. Wire the visitor into the input: path_recorder (plays a recording), CALC_direction_3d, or any CHOP with a direction (`degrees`, or `ry` in the lab frame) and/or a place (`tx ty tz`, a CALC's `cx cy cz`, or just three channels). Tilt (`pitch` or `rx`) tilts the view.
+2. Wire the visitor into the input: path_recorder (plays a recording), CALC_direction, or any CHOP with a direction (`degrees`, or `ry` in the lab frame) and/or a place (`tx ty tz`, a CALC's `cx cy cz`, or just three channels). Tilt (`pitch` or `rx`) tilts the view.
    Nothing wired in: make the viewer active and use the mouse. Room view: drag the figure to move it, anywhere else to turn it. Top view (top right): drag the figure to move it, anywhere else to turn it. The figure can walk up to 1 m out of the open back of the room, and a little wider there.
 3. Pick one question at a time with the buttons (Interaction, Space, Technical) and tick its checklist.
 4. To record a walk and play it back, use path_recorder: record the input there, then wire path_recorder into the simulator.
