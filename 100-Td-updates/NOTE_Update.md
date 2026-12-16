@@ -1,6 +1,6 @@
 # Update 100: paths, 360 navigation, simulator, sound
 
-**Status:** prepared December 11, 2026. Compared with update 75; updates 80 to 120 are folded into this one. The projection changes were tested on the lab projectors; the rest is not yet tested in the lab.
+**Status:** prepared December 11, 2026; re-exported December 16, 2026 with two fixes (see Fixed below). Compared with update 75; updates 80 to 120 are folded into this one. The projection changes were tested on the lab projectors; the rest is not yet tested in the lab.
 
 # New since update 75
 
@@ -40,6 +40,11 @@
 - **`projection_wall`** and **`projection_floor`** (renamed from `wall_projection` and `floor_projection`, so they sit together in the list; nav360 still finds the old names in older projects): the resolution CHOP also gives the wall or floor size in metres and pixels per metre; switching windows with License is fixed.
 - **Colours**: components and their notes are coloured by layer, as in the research catalogue: green sensing, blue spatial logic, cyan 360 video, yellow video output, red sound.
 - **Example project**: `toxes_example.toe` is now **`collection_base.toe`**. A smaller example sits in `example/Audio analysis 8channels`.
+
+## Fixed (16 December)
+
+- **`audio_analysis_ctrl`**: every track now carries its own sound. Before, all tracks played a copy of track 1, so muting one track left its sound audible through the others in `Ambisonics_sound_ctrl`. Mute now silences a track in the data and in the sound.
+- **`Ambisonics_sound_ctrl`**: each sound object has Audio input, Channel, Gain and Range again. The Listener header is no longer inside the list but its own section, above Listener Position.
 
 ## What you need to do
 
