@@ -1,6 +1,6 @@
 # Update 100: paths, 360 navigation, simulator, sound
 
-**Status:** prepared December 11, 2026; re-exported December 16, 2026 with two fixes (see Fixed below). Compared with update 75; updates 80 to 120 are folded into this one. The projection changes were tested on the lab projectors; the rest is not yet tested in the lab.
+**Status:** prepared December 11, 2026; re-exported December 16, 2026 with two fixes and December 18, 2026 with the examples brought up to date (see Fixed and Changed below). Compared with update 75; updates 80 to 120 are folded into this one. The projection changes were tested on the lab projectors; the rest is not yet tested in the lab.
 
 # New since update 75
 
@@ -45,6 +45,11 @@
 
 - **`audio_analysis_ctrl`**: every track now carries its own sound. Before, all tracks played a copy of track 1, so muting one track left its sound audible through the others in `Ambisonics_sound_ctrl`. Mute now silences a track in the data and in the sound.
 - **`Ambisonics_sound_ctrl`**: each sound object has Audio input, Channel, Gain and Range again. The Listener header is no longer inside the list but its own section, above Listener Position.
+
+## Changed (18 December)
+
+- **Audio analysis example** (`audio_analysis_8ch.toe`): uses the `audio_analysis_ctrl` and `Ambisonics_sound_ctrl` of this update, with both fixes above. Ranges are set by Math CHOPs (`math_radius` for the circle; `math_r`, `math_g`, `math_b` for the colour) instead of sums in parameter expressions: change **To Range** there.
+- **`collection_base.toe`**: a circle marks the visitor on the walls and on the floor, placed with `CALC_xyz_to_uv`.
 
 ## What you need to do
 
